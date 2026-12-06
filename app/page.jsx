@@ -1,4 +1,4 @@
-import { ArrowUpRight, Download, Sparkles, Smartphone, Mail, MapPin, Code2, Phone, Globe, Bot, Server, Check, ExternalLink, Calendar, Clock, Briefcase } from "lucide-react";
+import { ArrowUpRight, Download, Sparkles, Smartphone, Mail, MapPin, Code2, Phone, Globe, Bot, Server, Check, ExternalLink, Calendar, Clock } from "lucide-react";
 import Image from "next/image";
 import { Nav, Reveal, Spot } from "@/components/Ui";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
@@ -199,15 +199,7 @@ export default function Home() {
                       </div>
                     </header>
                     <p className="xp-summary">{e.summary}</p>
-                    <div className="t-metrics">{e.metrics.map((m) => <div key={m.label}><b>{m.value}</b><span>{m.label}</span></div>)}</div>
-                    <h4 className="xp-label">What I did</h4>
                     <ul className="xp-points">{e.points.map((p) => <li key={p}>{rich(p)}</li>)}</ul>
-                    {e.projects && (
-                      <>
-                        <h4 className="xp-label">Key projects</h4>
-                        <div className="xp-projects">{e.projects.map((p) => <span key={p}><Briefcase size={13} />{p}</span>)}</div>
-                      </>
-                    )}
                     <h4 className="xp-label">Tech stack</h4>
                     <div className="chips">{e.tech.map((t) => <span className="chip" key={t}>{t}</span>)}</div>
                   </article>

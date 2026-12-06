@@ -297,13 +297,6 @@ export const experience = [
       "Deployed web apps to production with SSL, integrating FastAPI, Razorpay and Firebase Authentication; published 3 apps to the App Store and Google Play.",
       "Accelerated feature delivery by **~30%** using AI tools (Claude, Cursor, MCP).",
     ],
-    projects: ["SolmarVillas", "Blue Sky Peptide", "Pet Emporio", "ShopperBeats"],
-    metrics: [
-      { label: "Faster page loads", value: "~30%" },
-      { label: "Organic traffic", value: "+25%" },
-      { label: "Faster delivery with AI", value: "~30%" },
-      { label: "Apps published", value: "3" },
-    ],
     tech: ["Next.js", "React", "React Native", "Drupal", "FastAPI", "WebSocket", "Jitsi", "Stripe", "Razorpay", "Firebase Auth", "Salesforce API", "Traveltek API", "Amazon Shipping API", "Claude / Cursor"],
   },
   {
@@ -320,11 +313,6 @@ export const experience = [
       "Engineered **Peace Mind Music** for artist Phil Barlow: a React Native playlist app with a Node.js and MongoDB backend, plus a WordPress landing page linking to both app stores.",
       "Handled client communication and delivered projects from planning to launch.",
     ],
-    projects: ["Telegram Tap-to-Earn Game", "MyLocat", "Peace Mind Music"],
-    metrics: [
-      { label: "User retention", value: "+35%" },
-      { label: "Lighthouse score", value: "90+" },
-    ],
     tech: ["React", "React Native", "Node.js", "MongoDB", "Figma", "WordPress", "Telegram Mini App"],
   },
   {
@@ -340,12 +328,6 @@ export const experience = [
       "Fixed **20+** critical bugs and integrated REST APIs across web and mobile apps.",
       "Crafted **10+** reusable Figma layouts, cutting designer-to-developer handoff time by **~30%**.",
       "Collaborated with senior developers across **10+** sprints on peer reviews and debugging.",
-    ],
-    metrics: [
-      { label: "Responsive pages", value: "8+" },
-      { label: "Critical bugs fixed", value: "20+" },
-      { label: "Faster design handoff", value: "~30%" },
-      { label: "Sprints delivered", value: "10+" },
     ],
     tech: ["React.js", "React Native", "REST APIs", "Figma", "Git"],
   },
