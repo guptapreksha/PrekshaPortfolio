@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Preksha Gupta · Portfolio (Next.js 14)
 
-# Run and deploy your AI Studio app
+- `data/content.js`  -> ALL text, projects, links live here (edit this first)
+- `app/globals.css`  -> colors, fonts, spacing tokens at the top
+- `public/`          -> put resume PDF (Preksha-Gupta-Resume.pdf) and images here
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/b6b32acc-9fed-4bfb-870c-bb9670f4d9fd
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Run: `npm install` then `npm run dev` (http://localhost:3000). Deploy: push to GitHub, Vercel builds automatically.

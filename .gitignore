@@ -1,8 +1,10 @@
-node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
-.env*
-!.env.example
+node_modules
+.next
+.env*.local
+
+# local reference / working files (not part of the site)
+/preksha-gupta---portfolio/
+/image.png
+/style.md
+/profilePhoto.png
+/certificates/
