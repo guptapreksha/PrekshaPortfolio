@@ -5,10 +5,17 @@ import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 import { profile } from "@/data/content";
 
+// Link previews (WhatsApp, LinkedIn, Slack, X…): title + description below, image = app/opengraph-image.png
+// (a 1200×630 screenshot of the hero). metadataBase turns that image path into a full URL.
+const shareTitle = `${profile.name} — ${profile.status}`;
+const shareText = "Full Stack & Mobile Engineer building React.js/Next.js web apps, Node.js & FastAPI backends and React Native apps for iOS and Android.";
+
 export const metadata = {
-  title: `${profile.name} · ${profile.role}`,
-  description: profile.intro,
-  openGraph: { title: `${profile.name} · ${profile.role}`, description: profile.intro, type: "website" },
+  metadataBase: new URL("https://prekshagupta1510.vercel.app"),
+  title: shareTitle,
+  description: shareText,
+  openGraph: { title: shareTitle, description: shareText, url: "/", siteName: profile.name, type: "website", locale: "en_IN" },
+  twitter: { card: "summary_large_image", title: shareTitle, description: shareText },
 };
 export const viewport = { themeColor: "#e8d8c4" };
 
