@@ -83,10 +83,9 @@ export const about = {
 };
 
 // platform: "web" shows a globe icon, "mobile" a phone icon. features = the short list on the card.
-// Project cards in the Work section + their "Case study" popups.
+// Project cards in the Work section.
 // Sources: PrekshaGupta_FS_Resume.pdf; Scott Stonebridge from scottstonebridge.com and its store listings.
-// Case-study sections challenges / architecture / results / lessons are optional: leave one out and it isn't shown.
-// Links: liveUrl (website), appStoreUrl, playStoreUrl, githubUrl show as buttons in the case study when filled in.
+// Links: liveUrl (website), appStoreUrl, playStoreUrl show as buttons on the card (and a LIVE badge) when filled in.
 export const projects = [
   {
     slug: "pet-emporio",
@@ -102,26 +101,6 @@ export const projects = [
       "Real-time chat with WebSocket",
       "Video consultations with Jitsi",
     ],
-    caseStudy: {
-      overview:
-        "Pet Emporio brings pet owners, vets, groomers and sellers into one marketplace: shopping, grooming and vet bookings, and online consultations across web and mobile.",
-      problem:
-        "Each type of user (customers, doctors, groomers, sellers and admins) needed its own tools, but all of them had to work on the same bookings, orders and records.",
-      solution:
-        "Built a role-based platform: 7 Next.js portals for every user type and 3 React Native apps for customers, doctors and groomers, connected to shared APIs with WebSocket chat and Jitsi video calls.",
-      keyFeatures: [
-        "Customer app: shop products, book grooming and vet appointments, chat and video-call with doctors.",
-        "Doctor app: manage appointments and run video consultations with pet owners.",
-        "Groomer app: handle bookings, customers and their pets day to day.",
-        "7 role-based Next.js web portals so every user type has a dedicated dashboard.",
-      ],
-      challenges: [
-        "Keeping bookings, chats and records in sync across 3 mobile apps and 7 web portals.",
-        "Adding real-time chat (WebSocket) and video consultations (Jitsi) into the React Native apps.",
-      ],
-      contribution:
-        "Developed the Next.js portals and React Native apps, and integrated WebSocket chat and Jitsi video consultations.",
-    },
   },
   {
     slug: "solmar-villas",
@@ -137,22 +116,6 @@ export const projects = [
       "Adjoining villas for large groups",
       "Group enquiries routed through Salesforce",
     ],
-    caseStudy: {
-      overview:
-        "SolmarVillas is a holiday villa-booking platform where guests browse villas, check amenities and see real-time availability and prices before booking.",
-      problem:
-        "Guests needed accurate, up-to-date availability and pricing, and large groups had no easy way to ask about booking several villas next to each other.",
-      solution:
-        "Built the platform with Drupal and React, pulling live availability and pricing from the Traveltek API, and added an adjoining-villas feature that sends group enquiries straight to the Solmar team through the Salesforce API.",
-      keyFeatures: [
-        "Villa pages with amenities, photos, live availability and pricing.",
-        "Real-time data from the Traveltek API, so prices and dates are always current.",
-        "Adjoining-villas feature for large groups booking neighbouring villas.",
-        "Group enquiries routed to the Solmar team through the Salesforce API.",
-      ],
-      contribution:
-        "Built the villa-booking experience in React on Drupal, integrated the Traveltek API, and developed the adjoining-villas feature with its Salesforce integration.",
-    },
   },
   {
     slug: "shopperbeats",
@@ -168,22 +131,6 @@ export const projects = [
       "Secure Stripe checkout",
       "Order tracking via Amazon Shipping APIs",
     ],
-    caseStudy: {
-      overview:
-        "ShopperBeats is a multivendor marketplace where several sellers list products in one store, and customers pay securely and track their orders.",
-      problem:
-        "The business needed one store for many vendors, with secure payments, shipment tracking and a way for admins to manage it all.",
-      solution:
-        "Built a multivendor e-commerce website with an admin panel, Stripe payments and order tracking powered by Amazon Shipping APIs.",
-      keyFeatures: [
-        "Multivendor catalogue: several sellers listing products in one store.",
-        "Admin panel to manage vendors, products and orders.",
-        "Secure checkout with Stripe payments.",
-        "Order tracking through Amazon Shipping APIs.",
-      ],
-      contribution:
-        "Created the storefront and admin panel, and integrated Stripe payments and Amazon Shipping order tracking.",
-    },
   },
   {
     slug: "blue-sky-peptide",
@@ -199,25 +146,6 @@ export const projects = [
       "~25% more organic traffic",
       "SEO across product and content pages",
     ],
-    caseStudy: {
-      overview:
-        "Blue Sky Peptide is an online store. I revamped the site in Next.js to make it faster and easier to find in search.",
-      problem:
-        "Slow pages were hurting the shopping experience and holding back search rankings.",
-      solution:
-        "Rebuilt the storefront in Next.js with a focus on page speed and SEO, so pages load faster and rank better.",
-      keyFeatures: [
-        "Next.js storefront rebuilt for speed.",
-        "SEO improvements across product and content pages.",
-        "Faster page loads on desktop and mobile.",
-      ],
-      results: [
-        "~30% faster page-load speed.",
-        "~25% more organic traffic.",
-      ],
-      contribution:
-        "Led the Next.js revamp, focusing on performance tuning and SEO.",
-    },
   },
   {
     slug: "scott-stonebridge-app",
@@ -235,22 +163,6 @@ export const projects = [
     ],
     appStoreUrl: "https://apps.apple.com/us/app/scott-stonebridge-psychic/id6766878822",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.scottsstoneapp",
-    caseStudy: {
-      overview:
-        "The Scott Stonebridge app brings the UK psychic medium's readings, meditations, updates and exclusive content to iPhone and Android.",
-      problem:
-        "Scott's clients book readings and listen to meditations through his website. They needed a simple way to do it from their phone, anytime and anywhere.",
-      solution:
-        "Built a cross-platform React Native app that puts readings, meditations, updates and exclusive content in one place, released on both the App Store and Google Play.",
-      keyFeatures: [
-        "Browse and book psychic readings.",
-        "Listen to guided meditations.",
-        "Latest updates and exclusive content from Scott.",
-        "One codebase for iOS and Android.",
-      ],
-      contribution:
-        "Developed the React Native app and released it to the App Store and Google Play.",
-    },
   },
   {
     slug: "peace-mind-music",
@@ -266,21 +178,6 @@ export const projects = [
       "WordPress landing page",
       "Links to both app stores",
     ],
-    caseStudy: {
-      overview:
-        "Peace Mind Music is a playlist app for artist Phil Barlow, letting listeners stream and enjoy his music on their phones.",
-      problem:
-        "The artist needed his own app for fans to listen to his music, plus a website to point people to it.",
-      solution:
-        "Engineered a React Native playlist app backed by a Node.js and MongoDB API, and a WordPress landing page linking to both app stores.",
-      keyFeatures: [
-        "Playlists of the artist's music in a React Native app.",
-        "Node.js and MongoDB backend for tracks and playlists.",
-        "WordPress landing page linking to the App Store and Google Play.",
-      ],
-      contribution:
-        "Built the React Native app, the Node.js and MongoDB backend, and the WordPress landing page.",
-    },
   },
 ];
 

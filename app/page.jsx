@@ -2,7 +2,6 @@ import { ArrowUpRight, Download, Sparkles, Smartphone, Mail, MapPin, Code2, Phon
 import Image from "next/image";
 import { Nav, Reveal, Spot } from "@/components/Ui";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
-import CaseStudy from "@/components/CaseStudy";
 import StepSlider from "@/components/StepSlider";
 import ContactForm from "@/components/ContactForm";
 import {
@@ -164,7 +163,6 @@ export default function Home() {
                           <div className="p-links">{links.map((l) => <a key={l.label} href={l.href} target="_blank" rel="noreferrer"><ExternalLink size={14} />{l.label}</a>)}</div>
                         )}
                         <div className="chips">{p.stack.map((s) => <span className="chip" key={s}>{s}</span>)}</div>
-                        <CaseStudy project={p} />
                       </div>
                     </div>
                   </Spot>
