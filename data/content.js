@@ -82,134 +82,173 @@ export const about = {
   ],
 };
 
+// Project cards in the Work section + their "Case study" popups.
+// Sources: PrekshaGupta_FS_Resume.pdf; Scott Stonebridge from scottstonebridge.com and its store listings.
+// Case-study sections challenges / architecture / results / lessons are optional: leave one out and it isn't shown.
+// Links: liveUrl (website), appStoreUrl, playStoreUrl, githubUrl show as buttons in the case study when filled in.
 export const projects = [
   {
-    slug: "pet-care-ecosystem",
-    title: "Pet Care Center Platform",
-    kind: "Mobile & Full-Stack Platform",
+    slug: "pet-emporio",
+    title: "Pet Emporio",
+    kind: "Full Stack Marketplace · Web & Mobile",
     blurb:
-      "Comprehensive pet-care platform featuring 3 React Native Expo mobile apps (Customer, Doctor, Groomer) and 7 web portals (Admin, Customer, Groomer, Doctor, Seller, Pharmacy, Lab-Technician).",
-    stack: ["React Native (Expo Router)", "TypeScript", "TanStack Query", "Zustand", "NativeWind", "Firebase", "Razorpay", "WebSocket", "Jitsi Meet", "React Hook Form", "REST Microservices"],
-    highlights: ["3 mobile apps", "7 web portals", "Video calls + live chat"],
+      "A pet-care marketplace with 7 role-based Next.js portals and 3 React Native apps (customer, doctor, groomer), plus real-time chat and video consultations.",
+    stack: ["Next.js", "React Native", "Expo", "TypeScript", "WebSocket", "Jitsi", "REST APIs"],
+    highlights: ["7 web portals", "3 mobile apps", "Chat + video consults"],
     visual: "pets",
-    // The reference listed GitHub/live links for each project, but they don't resolve (404 / no such site).
-    // Add real URLs here and a link will appear in the case study.
-    githubUrl: "",
-    liveUrl: "",
     caseStudy: {
       overview:
-        "Pet Care Center is a multi-app platform uniting healthcare, grooming, e-commerce, and lab management for pet care professionals and pet owners.",
+        "Pet Emporio brings pet owners, vets, groomers and sellers into one marketplace: shopping, grooming and vet bookings, and online consultations across web and mobile.",
       problem:
-        "Pet owners, veterinarians, groomers, and sellers required a unified ecosystem to handle appointment bookings, telehealth consults, e-commerce, pharmacy items, and lab records.",
+        "Each type of user (customers, doctors, groomers, sellers and admins) needed its own tools, but all of them had to work on the same bookings, orders and records.",
       solution:
-        "Engineered an end-to-end pet care platform comprising 3 cross-platform React Native (Expo) mobile apps and 7 web portals, equipped with Jitsi video calls, WebSocket chat, Razorpay checkout, and TanStack Query state sync.",
+        "Built a role-based platform: 7 Next.js portals for every user type and 3 React Native apps for customers, doctors and groomers, connected to shared APIs with WebSocket chat and Jitsi video calls.",
       keyFeatures: [
-        "Customer App: Product & pharmacy shopping, grooming/vet service bookings, Jitsi telehealth video/audio calls, and Razorpay checkout.",
-        "Doctor App: Telehealth consultations, live video/audio calls, appointment calendar management, patient medical histories, and digital e-prescriptions.",
-        "Groomer App: Staff-facing operations platform covering appointment scheduling, customer/pet profiles, in-app payments, promotions, and performance reports.",
-        "7 Web Portals: Dedicated web portals for Admin, Customer, Groomer, Doctor, Seller, Pharmacy, and Lab-Technician for centralized operation.",
+        "Customer app: shop products, book grooming and vet appointments, chat and video-call with doctors.",
+        "Doctor app: manage appointments and run video consultations with pet owners.",
+        "Groomer app: handle bookings, customers and their pets day to day.",
+        "7 role-based Next.js web portals so every user type has a dedicated dashboard.",
       ],
       challenges: [
-        "Synchronizing real-time state and medical records across 3 mobile applications and 7 web portals.",
-        "Integrating low-latency Jitsi video calls and WebSocket messaging inside Expo without bloating bundle size.",
+        "Keeping bookings, chats and records in sync across 3 mobile apps and 7 web portals.",
+        "Adding real-time chat (WebSocket) and video consultations (Jitsi) into the React Native apps.",
       ],
       contribution:
-        "Architected mobile application modules for Customer, Doctor, and Groomer apps, integrated Razorpay payments, Jitsi video calls, and synchronized APIs across web portals.",
-      architecture: [
-        "Expo Router file-based routing architecture with NativeWind styling across mobile apps.",
-        "TanStack Query for asynchronous state hydration and REST microservices API caching.",
-        "Firebase Authentication with Google & Facebook social sign-in and crash logging.",
-      ],
-      results: [
-        "30% faster checkout completion rate with Razorpay integration.",
-        "Sub-second real-time consultation chat delivery over WebSockets.",
-      ],
-      lessons:
-        "Modularizing video call native modules ensured smooth performance and rapid startup across iOS and Android.",
+        "Developed the Next.js portals and React Native apps, and integrated WebSocket chat and Jitsi video consultations.",
     },
   },
   {
-    slug: "ecommerce-shopping-platform",
-    title: "E-Commerce Shopping Platform",
-    kind: "Web & E-Commerce",
+    slug: "solmar-villas",
+    title: "SolmarVillas",
+    kind: "Booking Platform · Web",
     blurb:
-      "High-conversion web shopping platform with instant debounced search, dynamic cart management, coupon system, wishlist, and address autocompletion.",
-    stack: ["React.js", "Redux Toolkit", "TypeScript", "Tailwind CSS", "Google Maps API", "Razorpay", "REST API"],
-    highlights: ["Instant search", "Maps address autocomplete", "Razorpay checkout"],
+      "A villa-booking platform built with Drupal and React, showing amenities, live availability and pricing from the Traveltek API, with group enquiries routed through Salesforce.",
+    stack: ["React", "Drupal", "Traveltek API", "Salesforce API", "REST APIs"],
+    highlights: ["Live availability & pricing", "Adjoining-villas for groups", "Salesforce enquiries"],
+    visual: "villa",
+    caseStudy: {
+      overview:
+        "SolmarVillas is a holiday villa-booking platform where guests browse villas, check amenities and see real-time availability and prices before booking.",
+      problem:
+        "Guests needed accurate, up-to-date availability and pricing, and large groups had no easy way to ask about booking several villas next to each other.",
+      solution:
+        "Built the platform with Drupal and React, pulling live availability and pricing from the Traveltek API, and added an adjoining-villas feature that sends group enquiries straight to the Solmar team through the Salesforce API.",
+      keyFeatures: [
+        "Villa pages with amenities, photos, live availability and pricing.",
+        "Real-time data from the Traveltek API, so prices and dates are always current.",
+        "Adjoining-villas feature for large groups booking neighbouring villas.",
+        "Group enquiries routed to the Solmar team through the Salesforce API.",
+      ],
+      contribution:
+        "Built the villa-booking experience in React on Drupal, integrated the Traveltek API, and developed the adjoining-villas feature with its Salesforce integration.",
+    },
+  },
+  {
+    slug: "shopperbeats",
+    title: "ShopperBeats",
+    kind: "Multivendor E-Commerce · Web",
+    blurb:
+      "A multivendor e-commerce website with an admin panel, Stripe payments and order tracking through Amazon Shipping APIs.",
+    stack: ["React", "Node.js", "Stripe", "Amazon Shipping API", "REST APIs"],
+    highlights: ["Multivendor store", "Stripe checkout", "Live order tracking"],
     visual: "shop",
-    githubUrl: "",
-    liveUrl: "",
     caseStudy: {
       overview:
-        "Modern e-commerce shopping platform optimized for performance, conversion, and effortless user experience.",
+        "ShopperBeats is a multivendor marketplace where several sellers list products in one store, and customers pay securely and track their orders.",
       problem:
-        "E-commerce customers experienced friction during product filtering, cart updating, and checkout verification on mobile and web browsers.",
+        "The business needed one store for many vendors, with secure payments, shipment tracking and a way for admins to manage it all.",
       solution:
-        "Developed a high-performance single-page e-commerce web application featuring instant debounced search, Redux Toolkit state slice, Google Maps location API, and dynamic payment processing.",
+        "Built a multivendor e-commerce website with an admin panel, Stripe payments and order tracking powered by Amazon Shipping APIs.",
       keyFeatures: [
-        "Instant debounced product search and multi-category filtering.",
-        "Dynamic shopping cart and wishlist management with optimistic UI updates.",
-        "Address autocompletion and location verification via Google Maps API.",
-        "Streamlined multi-step checkout with integrated payment gateway.",
-      ],
-      challenges: [
-        "Optimizing high-frequency cart re-renders during quantity updates.",
-        "Ensuring accurate address validation and smooth payment gateway checkout.",
+        "Multivendor catalogue: several sellers listing products in one store.",
+        "Admin panel to manage vendors, products and orders.",
+        "Secure checkout with Stripe payments.",
+        "Order tracking through Amazon Shipping APIs.",
       ],
       contribution:
-        "Engineered cart & wishlist state managers, built instant search autocomplete filters, and designed responsive web UI layouts.",
-      architecture: [
-        "Redux Toolkit slice architecture for predictable cart state updates.",
-        "Google Maps JavaScript API for address autocompletion and location geocoding.",
-      ],
-      results: [
-        "35% growth in platform user engagement.",
-        "30% reduction in checkout drop-off rates.",
-      ],
-      lessons:
-        "Optimistic UI updates during cart modifications created a noticeably snappy shopping experience.",
+        "Created the storefront and admin panel, and integrated Stripe payments and Amazon Shipping order tracking.",
     },
   },
   {
-    slug: "react-native-music-healing",
-    title: "Sound Therapy & Music Healing App",
-    kind: "Mobile & Audio Tech",
+    slug: "blue-sky-peptide",
+    title: "Blue Sky Peptide",
+    kind: "E-Commerce Revamp · Next.js",
     blurb:
-      "Cross-platform sound therapy and frequency audio mobile app featuring binaural beats, ambient sound mixer, background playback, and custom sleep timers.",
-    stack: ["React Native (Expo)", "TypeScript", "Expo AV", "Zustand", "NativeWind", "Framer Motion", "AsyncStorage"],
-    highlights: ["Background playback", "Multi-track mixer", "Sleep timers"],
-    visual: "music",
-    githubUrl: "",
-    liveUrl: "",
+      "A full revamp of the Blue Sky Peptide e-commerce site in Next.js, improving page-load speed by ~30% and organic traffic by ~25%.",
+    stack: ["Next.js", "React", "SEO", "Performance Optimisation"],
+    highlights: ["~30% faster page loads", "+25% organic traffic", "SEO-first rebuild"],
+    visual: "speed",
     caseStudy: {
       overview:
-        "Mobile sound therapy and frequency healing app helping users relax, meditate, and improve sleep through tailored soundscapes.",
+        "Blue Sky Peptide is an online store. I revamped the site in Next.js to make it faster and easier to find in search.",
       problem:
-        "Users seeking audio meditation and sound frequency therapy lacked an offline-capable mobile app with background playback controls and custom audio soundscape mixing.",
+        "Slow pages were hurting the shopping experience and holding back search rankings.",
       solution:
-        "Engineered a React Native (Expo) sound healing app featuring persistent background audio playback, multi-track sound mixing, customizable sleep timers, and curated audio tracks.",
+        "Rebuilt the storefront in Next.js with a focus on page speed and SEO, so pages load faster and rank better.",
       keyFeatures: [
-        "High-quality audio streaming and offline playback with Expo AV audio engine.",
-        "Background audio control allowing play/pause and track skipping while screen is locked.",
-        "Interactive multi-track sound frequency & ambient sound mixer (binaural beats, rain, white noise).",
-        "Customizable sleep timers, session streaks, and favorite soundscape presets.",
-      ],
-      challenges: [
-        "Maintaining persistent audio playback when switching apps or locking device screen.",
-        "Optimizing multi-track audio buffer synchronization without audio glitches or memory leaks.",
-      ],
-      contribution:
-        "Built Expo AV audio engine wrapper, background audio lifecycle hooks, interactive sound mixer UI, and local preset storage with Zustand.",
-      architecture: [
-        "Expo AV audio playback engine with native lock-screen media controls.",
-        "Zustand lightweight store for managing sound layer volume levels and preset state.",
+        "Next.js storefront rebuilt for speed.",
+        "SEO improvements across product and content pages.",
+        "Faster page loads on desktop and mobile.",
       ],
       results: [
-        "Zero audio stutter during multi-track ambient sound mixing.",
-        "Smooth lock-screen background playback with minimal battery usage.",
+        "~30% faster page-load speed.",
+        "~25% more organic traffic.",
       ],
-      lessons:
-        "Properly disposing unused audio buffer instances prevented memory leaks during long listening sessions.",
+      contribution:
+        "Led the Next.js revamp, focusing on performance tuning and SEO.",
+    },
+  },
+  {
+    slug: "scott-stonebridge-app",
+    title: "Scott Stonebridge Psychic",
+    kind: "Mobile App · iOS & Android",
+    blurb:
+      "The official Scott Stonebridge app, “Psychic Guidance In Your Pocket”: readings, meditations, updates and exclusive content from the UK psychic medium, built in React Native.",
+    stack: ["React Native", "iOS", "Android", "REST APIs"],
+    highlights: ["Live on App Store", "Live on Google Play", "Readings & meditations"],
+    visual: "psychic",
+    appStoreUrl: "https://apps.apple.com/us/app/scott-stonebridge-psychic/id6766878822",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.scottsstoneapp",
+    caseStudy: {
+      overview:
+        "The Scott Stonebridge app brings the UK psychic medium's readings, meditations, updates and exclusive content to iPhone and Android.",
+      problem:
+        "Scott's clients book readings and listen to meditations through his website. They needed a simple way to do it from their phone, anytime and anywhere.",
+      solution:
+        "Built a cross-platform React Native app that puts readings, meditations, updates and exclusive content in one place, released on both the App Store and Google Play.",
+      keyFeatures: [
+        "Browse and book psychic readings.",
+        "Listen to guided meditations.",
+        "Latest updates and exclusive content from Scott.",
+        "One codebase for iOS and Android.",
+      ],
+      contribution:
+        "Developed the React Native app and released it to the App Store and Google Play.",
+    },
+  },
+  {
+    slug: "peace-mind-music",
+    title: "Peace Mind Music",
+    kind: "Mobile App · React Native + Node.js",
+    blurb:
+      "A React Native playlist app for artist Phil Barlow, with a Node.js and MongoDB backend and a WordPress landing page linking to both app stores.",
+    stack: ["React Native", "Node.js", "MongoDB", "WordPress"],
+    highlights: ["Artist playlist app", "Node.js + MongoDB API", "WordPress landing page"],
+    visual: "music",
+    caseStudy: {
+      overview:
+        "Peace Mind Music is a playlist app for artist Phil Barlow, letting listeners stream and enjoy his music on their phones.",
+      problem:
+        "The artist needed his own app for fans to listen to his music, plus a website to point people to it.",
+      solution:
+        "Engineered a React Native playlist app backed by a Node.js and MongoDB API, and a WordPress landing page linking to both app stores.",
+      keyFeatures: [
+        "Playlists of the artist's music in a React Native app.",
+        "Node.js and MongoDB backend for tracks and playlists.",
+        "WordPress landing page linking to the App Store and Google Play.",
+      ],
+      contribution:
+        "Built the React Native app, the Node.js and MongoDB backend, and the WordPress landing page.",
     },
   },
 ];
