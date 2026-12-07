@@ -82,6 +82,7 @@ export const about = {
   ],
 };
 
+// platform: "web" shows a globe icon, "mobile" a phone icon. features = the short list on the card.
 // Project cards in the Work section + their "Case study" popups.
 // Sources: PrekshaGupta_FS_Resume.pdf; Scott Stonebridge from scottstonebridge.com and its store listings.
 // Case-study sections challenges / architecture / results / lessons are optional: leave one out and it isn't shown.
@@ -94,8 +95,13 @@ export const projects = [
     blurb:
       "A pet-care marketplace with 7 role-based Next.js portals and 3 React Native apps (customer, doctor, groomer), plus real-time chat and video consultations.",
     stack: ["Next.js", "React Native", "Expo", "TypeScript", "WebSocket", "Jitsi", "REST APIs"],
-    highlights: ["7 web portals", "3 mobile apps", "Chat + video consults"],
-    visual: "pets",
+    platform: "web",
+    features: [
+      "7 role-based web portals (admin, seller, doctor and more)",
+      "3 React Native apps: customer, doctor, groomer",
+      "Real-time chat with WebSocket",
+      "Video consultations with Jitsi",
+    ],
     caseStudy: {
       overview:
         "Pet Emporio brings pet owners, vets, groomers and sellers into one marketplace: shopping, grooming and vet bookings, and online consultations across web and mobile.",
@@ -124,8 +130,13 @@ export const projects = [
     blurb:
       "A villa-booking platform built with Drupal and React, showing amenities, live availability and pricing from the Traveltek API, with group enquiries routed through Salesforce.",
     stack: ["React", "Drupal", "Traveltek API", "Salesforce API", "REST APIs"],
-    highlights: ["Live availability & pricing", "Adjoining-villas for groups", "Salesforce enquiries"],
-    visual: "villa",
+    platform: "web",
+    features: [
+      "Live availability & pricing via Traveltek API",
+      "Villa amenities, photos and details",
+      "Adjoining villas for large groups",
+      "Group enquiries routed through Salesforce",
+    ],
     caseStudy: {
       overview:
         "SolmarVillas is a holiday villa-booking platform where guests browse villas, check amenities and see real-time availability and prices before booking.",
@@ -150,8 +161,13 @@ export const projects = [
     blurb:
       "A multivendor e-commerce website with an admin panel, Stripe payments and order tracking through Amazon Shipping APIs.",
     stack: ["React", "Node.js", "Stripe", "Amazon Shipping API", "REST APIs"],
-    highlights: ["Multivendor store", "Stripe checkout", "Live order tracking"],
-    visual: "shop",
+    platform: "web",
+    features: [
+      "Multivendor product catalogue",
+      "Admin panel for vendors and orders",
+      "Secure Stripe checkout",
+      "Order tracking via Amazon Shipping APIs",
+    ],
     caseStudy: {
       overview:
         "ShopperBeats is a multivendor marketplace where several sellers list products in one store, and customers pay securely and track their orders.",
@@ -176,8 +192,13 @@ export const projects = [
     blurb:
       "A full revamp of the Blue Sky Peptide e-commerce site in Next.js, improving page-load speed by ~30% and organic traffic by ~25%.",
     stack: ["Next.js", "React", "SEO", "Performance Optimisation"],
-    highlights: ["~30% faster page loads", "+25% organic traffic", "SEO-first rebuild"],
-    visual: "speed",
+    platform: "web",
+    features: [
+      "Next.js storefront rebuild",
+      "~30% faster page loads",
+      "~25% more organic traffic",
+      "SEO across product and content pages",
+    ],
     caseStudy: {
       overview:
         "Blue Sky Peptide is an online store. I revamped the site in Next.js to make it faster and easier to find in search.",
@@ -205,8 +226,13 @@ export const projects = [
     blurb:
       "The official Scott Stonebridge app, “Psychic Guidance In Your Pocket”: readings, meditations, updates and exclusive content from the UK psychic medium, built in React Native.",
     stack: ["React Native", "iOS", "Android", "REST APIs"],
-    highlights: ["Live on App Store", "Live on Google Play", "Readings & meditations"],
-    visual: "psychic",
+    platform: "mobile",
+    features: [
+      "Browse and book psychic readings",
+      "Guided meditations",
+      "Updates and exclusive content",
+      "Released on iOS and Android",
+    ],
     appStoreUrl: "https://apps.apple.com/us/app/scott-stonebridge-psychic/id6766878822",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.scottsstoneapp",
     caseStudy: {
@@ -233,8 +259,13 @@ export const projects = [
     blurb:
       "A React Native playlist app for artist Phil Barlow, with a Node.js and MongoDB backend and a WordPress landing page linking to both app stores.",
     stack: ["React Native", "Node.js", "MongoDB", "WordPress"],
-    highlights: ["Artist playlist app", "Node.js + MongoDB API", "WordPress landing page"],
-    visual: "music",
+    platform: "mobile",
+    features: [
+      "Playlists of the artist's music",
+      "Node.js + MongoDB backend",
+      "WordPress landing page",
+      "Links to both app stores",
+    ],
     caseStudy: {
       overview:
         "Peace Mind Music is a playlist app for artist Phil Barlow, letting listeners stream and enjoy his music on their phones.",

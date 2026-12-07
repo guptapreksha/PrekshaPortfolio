@@ -2,7 +2,6 @@ import { ArrowUpRight, Download, Sparkles, Smartphone, Mail, MapPin, Code2, Phon
 import Image from "next/image";
 import { Nav, Reveal, Spot } from "@/components/Ui";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
-import Visual from "@/components/Visuals";
 import CaseStudy from "@/components/CaseStudy";
 import StepSlider from "@/components/StepSlider";
 import ContactForm from "@/components/ContactForm";
@@ -137,21 +136,41 @@ export default function Home() {
         <div className="container">
           <div className="sec-head"><Reveal><span className="eyebrow">Featured work</span></Reveal><Reveal delay={0.08}><h2 className="display">Production builds across mobile &amp; web.</h2></Reveal></div>
           <div className="projects">
-            {projects.map((p, i) => (
-              <Reveal key={p.slug}>
-                <Spot className="project">
-                  <Visual type={p.visual} />
-                  <div className="p-body">
-                    <span className="p-idx">0{i + 1} / 0{projects.length}</span>
-                    <div><h3>{p.title}</h3><span className="p-kind">{p.kind}</span></div>
-                    <p>{p.blurb}</p>
-                    <div className="p-hl">{p.highlights.map((h) => <span key={h}>{h}</span>)}</div>
-                    <div className="chips">{p.stack.map((s) => <span className="chip" key={s}>{s}</span>)}</div>
-                    <CaseStudy project={p} />
-                  </div>
-                </Spot>
-              </Reveal>
-            ))}
+            {projects.map((p, i) => {
+              const links = [
+                p.liveUrl && { label: "Website", href: p.liveUrl },
+                p.appStoreUrl && { label: "App Store", href: p.appStoreUrl },
+                p.playStoreUrl && { label: "Google Play", href: p.playStoreUrl },
+              ].filter(Boolean);
+              const mobile = p.platform === "mobile";
+              return (
+                <Reveal key={p.slug} delay={(i % 3) * 0.08}>
+                  <Spot className="project">
+                    <div className="p-banner">
+                      <span className="p-type">{mobile ? "Mobile app" : "Web"}</span>
+                      {mobile ? <Smartphone size={54} strokeWidth={1.6} /> : <Globe size={54} strokeWidth={1.6} />}
+                      {links[0] && <a className="p-ext" href={links[0].href} target="_blank" rel="noreferrer" aria-label={`Open ${p.title}`}><ExternalLink size={18} /></a>}
+                    </div>
+                    <div className="p-body">
+                      <div className="p-head">
+                        <div><h3>{p.title}</h3><span className="p-kind">{p.kind}</span></div>
+                        {links.length > 0 && <span className="p-live">LIVE</span>}
+                      </div>
+                      <p>{p.blurb}</p>
+                      <h4 className="p-label">Key features</h4>
+                      <ul className="p-features">{p.features.map((f) => <li key={f}>{f}</li>)}</ul>
+                      <div className="p-foot">
+                        {links.length > 0 && (
+                          <div className="p-links">{links.map((l) => <a key={l.label} href={l.href} target="_blank" rel="noreferrer"><ExternalLink size={14} />{l.label}</a>)}</div>
+                        )}
+                        <div className="chips">{p.stack.map((s) => <span className="chip" key={s}>{s}</span>)}</div>
+                        <CaseStudy project={p} />
+                      </div>
+                    </div>
+                  </Spot>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </section>
