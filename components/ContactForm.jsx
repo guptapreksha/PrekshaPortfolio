@@ -3,10 +3,10 @@ import { useEffect, useState } from "react";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 
 // Messages are sent through Web3Forms (https://web3forms.com) straight to your inbox.
-// Set NEXT_PUBLIC_WEB3FORMS_KEY (in .env.local and in Vercel) to your Web3Forms access key.
-// The key is safe to be public: it can only send to the email it was created for.
+// The access key is safe to be public: it can only send to the email it was created for
+// (prekshag1510@gmail.com). NEXT_PUBLIC_WEB3FORMS_KEY, if set, overrides it.
 // Without a key, the form falls back to opening the visitor's email app.
-const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "059e6d3e-0a5e-4f39-a33a-5b570a66eab9";
 const empty = { name: "", email: "", message: "" };
 
 export default function ContactForm({ to }) {
