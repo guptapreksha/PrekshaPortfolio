@@ -86,6 +86,7 @@ export const about = {
 // Project cards in the Work section.
 // Sources: PrekshaGupta_FS_Resume.pdf; Scott Stonebridge from scottstonebridge.com and its store listings.
 // Links: liveUrl (website), appStoreUrl, playStoreUrl show as buttons on the card (and a LIVE badge) when filled in.
+// live: true shows the LIVE badge without any link.
 export const projects = [
   {
     slug: "pet-emporio",
@@ -104,6 +105,7 @@ export const projects = [
   },
   {
     slug: "solmar-villas",
+    live: true,
     title: "SolmarVillas",
     kind: "Booking Platform · Web",
     blurb:
@@ -134,6 +136,7 @@ export const projects = [
   },
   {
     slug: "blue-sky-peptide",
+    live: true,
     title: "Blue Sky Peptide",
     kind: "E-Commerce Revamp · Next.js",
     blurb:
@@ -149,6 +152,7 @@ export const projects = [
   },
   {
     slug: "shrimp-and-co",
+    live: true,
     title: "Shrimp & Co.",
     kind: "Restaurant Website · WordPress",
     blurb:
@@ -179,6 +183,7 @@ export const projects = [
   },
   {
     slug: "glimpse-it",
+    live: true,
     title: "Glimpse It",
     kind: "Mobile App · React Native",
     blurb:
@@ -194,6 +199,7 @@ export const projects = [
   },
   {
     slug: "buzzify",
+    live: true,
     title: "Buzzify",
     kind: "Mobile App · React Native",
     blurb:
@@ -209,6 +215,7 @@ export const projects = [
   },
   {
     slug: "peace-mind-music",
+    live: true,
     title: "Peace Mind Music",
     kind: "Mobile App · React Native + Node.js",
     blurb:

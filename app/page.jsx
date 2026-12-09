@@ -153,7 +153,7 @@ export default function Home() {
                     <div className="p-body">
                       <div className="p-head">
                         <div><h3>{p.title}</h3><span className="p-kind">{p.kind}</span></div>
-                        {links.length > 0 && <span className="p-live">LIVE</span>}
+                        {(p.live || links.length > 0) && <span className="p-live">LIVE</span>}
                       </div>
                       <p>{p.blurb}</p>
                       <h4 className="p-label">Key features</h4>
