@@ -148,6 +148,21 @@ export const projects = [
     ],
   },
   {
+    slug: "shrimp-and-co",
+    title: "Shrimp & Co.",
+    kind: "Restaurant Website · WordPress",
+    blurb:
+      "The website for Shrimp & Co., a UK seafood restaurant brand inspired by coastal street food, with menus, branch location pages, table booking and online ordering through Deliveroo.",
+    stack: ["WordPress", "Elementor", "Responsive Design", "SEO"],
+    platform: "web",
+    features: [
+      "Menu and allergen menu for every branch",
+      "Location pages with Deliveroo ordering",
+      "Book-a-table popup",
+      "Gift voucher, franchise and careers pages",
+    ],
+  },
+  {
     slug: "scott-stonebridge-app",
     title: "Scott Stonebridge Psychic",
     kind: "Mobile App · iOS & Android",
@@ -163,6 +178,36 @@ export const projects = [
     ],
     appStoreUrl: "https://apps.apple.com/us/app/scott-stonebridge-psychic/id6766878822",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.scottsstoneapp",
+  },
+  {
+    slug: "glimpse-it",
+    title: "Glimpse It",
+    kind: "Mobile App · React Native",
+    blurb:
+      "A low-tox lifestyle app for discovering and buying products from trusted brands, with practical suggestions and curated recommendations for natural skincare, non-toxic cleaners and eco-friendly personal care.",
+    stack: ["React Native", "iOS", "REST APIs"],
+    platform: "mobile",
+    features: [
+      "Discover and shop low-tox products",
+      "Curated brand recommendations",
+      "Tips to reduce toxins at home",
+      "Released on the App Store",
+    ],
+  },
+  {
+    slug: "buzzify",
+    title: "Buzzify",
+    kind: "Mobile App · React Native",
+    blurb:
+      "A short-news app that delivers the day's stories in about 60 words each, with AI-powered recommendations and a way for readers to submit their own stories.",
+    stack: ["React Native", "Android", "REST APIs"],
+    platform: "mobile",
+    features: [
+      "News stories in ~60 words",
+      "AI-powered recommendations",
+      "Reader-submitted stories",
+      "Released on Google Play",
+    ],
   },
   {
     slug: "peace-mind-music",

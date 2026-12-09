@@ -96,7 +96,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
 .container { width: min(var(--maxw), 100% - 48px); margin-inline: auto; }
-section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
+section { padding: clamp(56px, 7vw, 96px) 0; position: relative; }
 
 /* ───────── TYPE ───────── */
 .display {
