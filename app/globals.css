@@ -522,6 +522,16 @@ h2.display { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; }
 .contact-send:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -14px rgba(0, 0, 0, 0.55); }
 .contact-send svg { transition: transform 0.3s var(--ease); }
 .contact-send:hover svg { transform: translate(3px, -3px); }
+.contact-send:disabled { opacity: 0.7; cursor: wait; transform: none; box-shadow: none; }
+.contact-send:disabled svg { transform: none; }
+.contact-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.spin { animation: spin 0.9s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.toast { position: fixed; left: 50%; bottom: 28px; z-index: 1000; display: flex; align-items: center; gap: 12px; max-width: min(92vw, 440px); padding: 14px 20px; border-radius: 14px; font-size: 0.95rem; font-weight: 500; line-height: 1.45; color: #f5ece1; background: #2a0e12; border: 1px solid rgba(232, 216, 196, 0.18); box-shadow: 0 20px 50px -18px rgba(0, 0, 0, 0.6); transform: translateX(-50%); animation: toast-in 0.4s var(--ease); }
+.toast svg { flex: none; }
+.toast.success svg { color: #6fcf97; }
+.toast.error svg { color: #f2994a; }
+@keyframes toast-in { from { opacity: 0; transform: translate(-50%, 16px); } to { opacity: 1; transform: translate(-50%, 0); } }
 @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
 @media (max-width: 480px) { .contact-card { padding: 16px; gap: 14px; } .contact-ic { width: 44px; height: 44px; } }
 
