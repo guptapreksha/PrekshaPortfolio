@@ -86,10 +86,11 @@ export const about = {
 // Project cards in the Work section.
 // Sources: PrekshaGupta_FS_Resume.pdf; Scott Stonebridge from scottstonebridge.com and its store listings.
 // Links: liveUrl (website), appStoreUrl, playStoreUrl show as buttons on the card (and a LIVE badge) when filled in.
-// live: true shows the LIVE badge without any link.
+// live: true shows the LIVE badge without any link. inDevelopment: true shows an IN DEVELOPMENT badge instead.
 export const projects = [
   {
     slug: "pet-emporio",
+    inDevelopment: true,
     title: "Pet Emporio",
     kind: "Full Stack Marketplace · Web & Mobile",
     blurb:
@@ -121,6 +122,7 @@ export const projects = [
   },
   {
     slug: "shopperbeats",
+    live: true,
     title: "ShopperBeats",
     kind: "Multivendor E-Commerce · Web",
     blurb:
