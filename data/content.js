@@ -176,8 +176,6 @@ export const projects = [
       "Updates and exclusive content",
       "Released on iOS and Android",
     ],
-    appStoreUrl: "https://apps.apple.com/us/app/scott-stonebridge-psychic/id6766878822",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.scottsstoneapp",
   },
   {
     slug: "glimpse-it",
