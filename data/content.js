@@ -170,6 +170,7 @@ export const projects = [
   },
   {
     slug: "scott-stonebridge-app",
+    live: true,
     title: "Scott Stonebridge Psychic",
     kind: "Mobile App · iOS & Android",
     blurb:
